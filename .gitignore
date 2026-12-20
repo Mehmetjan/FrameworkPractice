@@ -1,1 +1,29 @@
-/target/
+# Maven / build outputs
+target/
+bin/
+build/
+dist/
+*.class
+
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
